@@ -186,7 +186,7 @@ A staging copy of that site, made with the API's clone endpoint, was then used f
 - **Read-only file system:** a site whose PHP file system permissions are set to read-only hasn't been tried.
 - **No pre-push backup:** rely on Pressable's daily backups and the database copy the add-on keeps.
 - **Multisite:** the domain columns in `wp_blogs` and `wp_site` are not rewritten.
-- **Windows:** password logins aren't supported (add Local's key in MyPressable), and nothing has been tested on Windows.
+- **Windows:** password logins aren't supported (add Local's key in MyPressable). A full pull has been run on Windows 11 with ConnectLocal for Pressable after the Windows path fixes; pushes haven't been tried on Windows.
 
 ## Development
 
